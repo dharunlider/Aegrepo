@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Registration Confirmation - AEG International College</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            padding: 20px;
+            margin: 0;
+            color: black;
+        }
+
+        .container {
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 8px;
+            max-width: 650px;
+            margin: 0 auto;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            color: black;
+        }
+
+        .header img {
+            max-height: 80px;
+            margin-bottom: 20px;
+        }
+
+        .content {
+            font-size: 16px;
+            line-height: 1.6;
+            color: black;
+        }
+
+        .content p {
+            margin: 10px 0;
+            color: black;
+            font-weight: normal;
+        }
+
+        h2 {
+            color: black;
+            font-weight: bold;
+            margin: 10px 0;
+        }
+
+        .highlight {
+            font-weight: bold;
+            color: black;
+        }
+
+        .green {
+            color: black;
+            font-weight: bold;
+        }
+
+        .footer {
+            margin-top: 30px;
+            font-size: 12px;
+            color: black;
+            border-top: 1px solid #ccc;
+            padding-top: 15px;
+        }
+
+        .signature {
+            margin-top: 20px;
+            color: black;
+        }
+
+        .signature p {
+            margin: 4px 0;
+            color: black;
+        }
+
+        .quote {
+            font-style: italic;
+            font-size: 12px;
+            color: black;
+            margin-top: 10px;
+        }
+
+        .environment {
+            font-size: 11px;
+            color: black;
+            margin-top: 8px;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="header" style="text-align: center;">
+        <img src="https://aegcollege.edu.sg/wp-content/uploads/2025/02/AEG-Logo-small-small.png" alt="AEG Logo">
+    </div>
+
+    <div class="content">
+        <p>Hello Mr. / Ms. <span th:text="${studentName}">Student</span>,</p>
+
+        <h2>Way to go!</h2>
+
+        <p>We are happy to announce that AEG International College has extended an offer of admission to you for</p>
+
+        <p class="green" th:text="${courseName}">WRITE COURSE NAME</p>
+
+        <p><span class="highlight">Class Start Date:</span> <span th:text="${ClassStartDate}">DD/MM/YYYY</span></p>
+        <p><span class="highlight">Student ID:</span> <span th:text="${customId}">AEXXXXX</span></p>
+
+        <p>Please find the documents such as LOA, Student Contract, Advisory Note for your reference.</p>
+        <p>Please check your particulars as well.</p>
+        <p>To confirm your registration, you need to come down to sign your student contract.</p>
+
+        <div class="signature">
+            <p>Thank you.</p>
+            <p><strong>Best Regards,</strong><br>Evelienemari</p>
+            <p>Business Development Manager</p>
+        </div>
+
+        <div class="quote">
+            "Education's purpose is to replace an empty mind with an open one." – Malcolm Forbes
+        </div>
+
+        <div class="environment">
+            Please consider the environment before printing this email.<br><br>
+
+            <b>Vision</b>
+            <p>To be the preferred educational institution, offering a unique technical and entrepreneurial management education to school leavers and working adults.</p>
+
+            <b>Mission</b>
+            <p>Our aim is to imbibe knowledge, sustain understanding, and prepare our students to acquire tertiary education. To nurture, build strong minds and character in a holistic and friendly environment, enabling them to become entrepreneurs and leaders in an ever-changing world.</p>
+
+            <b>Core Values</b>
+            <p>
+                1. <b>Assurance</b><br>
+                2. <b>Excellence</b><br>
+                3. <b>Guidance</b>
+            </p>
+
+            <b>Culture</b>
+            <p>The culture of our center will be a friendly learning environment that seeks to build a customer-centric culture among staff as well as promote care for students, determining key customer/students’ requirements and their ability to study and grasp the subject. Maintaining a professional image to give a positive and favorable perspective to stakeholders. To foster teamwork & enhance efficient communication. Care, creativity, and professionalism are also part of our culture.</p>
+        </div>
+    </div>
+</div>
+</body>
+</html>

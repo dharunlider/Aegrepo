@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Registration Confirmation - AEG International College</title>
+    <style>
+        body, table, th, a, h1, h2, h3, h4, h5, h6, strong, b, p {
+            color: #000000 ;
+        }
+    </style>
+</head>
+<body style="font-family: Arial, sans-serif; font-size: 14px; line-height: 1.6; margin: 0; padding: 20px; color: #000000;">
+
+<!-- Logo -->
+<div style="text-align: left;">
+    <img class="logo" src="https://aegcollege.edu.sg/wp-content/uploads/2025/02/AEG-Logo-small-small.png"
+         alt="AEG Logo">
+</div>
+
+<p>Dear <strong th:text="${name}">Name</strong>,</p>
+
+<p><strong>Welcome to AEG International College!</strong></p>
+
+<p>
+    We are pleased to inform you that you have been offered admission to the following course.<br>
+    Kindly review the attached Offer Letter, sign it, and return a signed copy to confirm your registration.
+</p>
+
+<p>
+    Should you have any questions or need further assistance, please feel free to contact us.
+</p>
+
+<p>
+    Warm regards,<br>
+    <strong>AEG International College</strong>
+</p>
+
+<p>Below are your registration details:</p>
+
+<h3>🧾 Personal Details</h3>
+<table cellpadding="5" cellspacing="0">
+    <tr>
+        <td><strong>Name:</strong></td>
+        <td th:text="${name}">[Name]</td>
+    </tr>
+    <tr>
+        <td><strong>Email:</strong></td>
+        <td>
+            <a th:href="'mailto:' + ${email}" th:text="${email}" style="color: blue; text-decoration: none;">email@example.com</a>
+        </td>
+
+    </tr>
+    <tr>
+        <td><strong>Phone:</strong></td>
+        <td th:text="${phone}">[Phone]</td>
+    </tr>
+    <tr>
+        <td><strong>Date of Birth:</strong></td>
+        <td th:text="${dob}">[DOB]</td>
+    </tr>
+</table>
+
+<br>
+
+<table cellpadding="5" cellspacing="0">
+    <tr>
+        <td><strong>Course Name:</strong></td>
+        <td th:text="${course}">[course]</td>
+    </tr>
+    <tr>
+        <td><strong>Commencement Date:</strong></td>
+        <td th:text="${commencementDate}">[Start Date]</td>
+    </tr>
+</table>
+
+<br>
+
+<h3>📍 Contact Information</h3>
+<table cellpadding="5" cellspacing="0">
+    <tr>
+        <td><strong>Campus Address:</strong></td>
+        <td>
+            <a href="https://maps.google.com/?q=134+Jurong+Gateway+Road,+#04-307C" target="_blank">
+                134 Jurong Gateway Road, #04-307C
+            </a><br>
+            Singapore 600134
+        </td>
+    </tr>
+    <tr>
+        <td><strong>Contact Numbers:</strong></td>
+        <td>
+            (+65) 8049-8405<br>
+            (+65) 8894-4048
+        </td>
+    </tr>
+    <tr>
+        <td><strong>Office Hours:</strong></td>
+        <td>
+            Mon–Fri: 11:00–21:00<br>
+            Sat–Sun: 09:00–18:00
+        </td>
+    </tr>
+</table>
+
+<br>
+
+<p>We look forward to supporting your academic journey.<br>
+    <strong>AEG International College</strong></p>
+<b>Vision</b>
+<p>To be the preferred educational institution, offering a unique technical and entrepreneurial management education to school leavers and working adults.</p>
+<b>Mission</b>
+<P>Our aim is to imbibe knowledge, sustain understanding, and prepare our students to acquire tertiary education. To nurture, build strong minds and character in a holistic and friendly environment, enabling them to become entrepreneurs and leaders in an ever-changing world Core Values</P>
+<b>Core values</b>
+<br>
+<b style="line-height:20px">1.Assurance</b>
+<br>
+<b>2.Excellence</b>
+<br>
+<b style="line-height:20px">3.Guidance </b>
+<br><br>
+<b >Culture</b>
+
+<p>The culture of our center will be a friendly learning environment that seeks to build a customer-centric culture among staff as well as promote care for students, determining key customer/students’ requirements and their ability to study and grasp the subject. Maintaining a professional image to give a positive and favorable perspective to stakeholders. To foster teamwork & enhance efficient communication. Care, creativity, and professionalism are also part of our culture</p>
+
+<p style="font-size: 12px; color: gray;">
+    This is an automated confirmation email. If you have any questions, feel free to contact us.
+</p>
+
+</body>
+</html>
